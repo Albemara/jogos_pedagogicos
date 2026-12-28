@@ -63,9 +63,8 @@
         </p>
         <div class="hero-note">
           <p>
-            <strong>Feito para pais e professores.</strong>
-            Use os filtros abaixo para encontrar recursos adequados
-            à criança que você acompanha.
+            <strong>Feito para professores, famílias e alunos.</strong>
+            Escolha abaixo quem vai usar a trilha.
           </p>
         </div>
       </div>
@@ -77,6 +76,58 @@
         <circle cx="195" cy="62" r="13" fill="#7A5C9E" />
         <circle cx="260" cy="20" r="13" fill="#6E7A3A" />
       </svg>
+    </div>
+  </section>
+
+  <!-- ESCOLHA DE PERFIL -->
+  <div class="wrap perfis">
+    <h2>Quem vai usar a trilha?</h2>
+    <div class="perfil-botoes">
+      <button class="perfil-btn" data-perfil="professores" aria-pressed="false">
+        <span aria-hidden="true">🍎</span> Sou professor(a)
+      </button>
+      <button class="perfil-btn" data-perfil="pais" aria-pressed="false">
+        <span aria-hidden="true">🏠</span> Sou pai, mãe ou responsável
+      </button>
+      <button class="perfil-btn" data-perfil="aluno" aria-pressed="false">
+        <span aria-hidden="true">🎮</span> Sou aluno(a)
+      </button>
+    </div>
+  </div>
+
+  <!-- ÁREA DO PROFESSOR -->
+  <section class="wrap area" id="area-professores" hidden>
+    <button class="voltar">← Voltar ao início</button>
+    <h2>Área do professor</h2>
+    <ul>
+      <li>Escolha primeiro a habilidade que quer trabalhar e depois o jogo.</li>
+      <li>Teste o jogo antes da aula e verifique se precisa de internet ou cadastro.</li>
+      <li>Adapte o tempo, o nível e o apoio a cada estudante.</li>
+      <li>Tenha uma atividade sem tela como alternativa.</li>
+    </ul>
+  </section>
+
+  <!-- ÁREA DOS PAIS -->
+  <section class="wrap area" id="area-pais" hidden>
+    <button class="voltar">← Voltar ao início</button>
+    <h2>Área dos pais e responsáveis</h2>
+    <ul>
+      <li>Jogue junto, principalmente nas primeiras vezes.</li>
+      <li>Prefira momentos curtos e avise antes de terminar.</li>
+      <li>Comemore o esforço, não só o acerto.</li>
+      <li>Alterne os jogos na tela com as brincadeiras sem tela.</li>
+    </ul>
+  </section>
+
+  <!-- ÁREA DO ALUNO -->
+  <section class="wrap area area-aluno" id="area-aluno" hidden>
+    <button class="voltar">← Voltar ao início</button>
+    <h2>Vamos jogar?</h2>
+    <div class="jogos-aluno">
+      <a href="https://brincandocomarie.com.br/" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">🔤</span>Letras</a>
+      <a href="https://www.coquinhos.com" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">🔢</span>Letras e números</a>
+      <a href="https://www.escolagames.com.br" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">🌎</span>Descobertas</a>
+      <a href="https://www.ludoeducativo.com.br" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">🧩</span>Desafios</a>
     </div>
   </section>
 
@@ -116,7 +167,7 @@
           quanto para reforço.
         </p>
         <div class="cards">
-          <a class="card" href="https://wordwall.net" target="_blank" rel="noopener noreferrer">
+          <a class="card" data-somente="professores" href="https://wordwall.net" target="_blank" rel="noopener noreferrer">
             <div class="card-top">
               <h3>Wordwall</h3>
               <span class="tag" style="background: var(--mostarda);">
@@ -154,7 +205,7 @@
               </svg>
             </span>
           </a>
-          <a class="card" href="https://www.educaplay.com" target="_blank" rel="noopener noreferrer">
+          <a class="card" data-somente="professores" href="https://www.educaplay.com" target="_blank" rel="noopener noreferrer">
             <div class="card-top">
               <h3>Educaplay</h3>
               <span class="tag" style="background: var(--mostarda);">
@@ -621,7 +672,6 @@
     </div>
   </section>
   <!--RODAPÉ-->
-  </footer>
   <!-- JAVASCRIPT-->
   <script src="js/script.js"></script>
 </body>
