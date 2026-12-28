@@ -48,9 +48,7 @@ function mostrarPerfil(perfil) {
 
   // Tela do aluno: esconde o restante para ter poucas opções
   partesAdultos.forEach(parte => {
-    parte.hidden = perfil === 'aluno';
-  });
-
+   parte.hidden = perfil === 'aluno' || (perfil === '' && !parte.matches('.about'));
   // Pais não veem as ferramentas de montar aulas
   somenteProfessores.forEach(cartao => {
     cartao.hidden = perfil === 'pais';
