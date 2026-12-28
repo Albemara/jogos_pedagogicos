@@ -46,15 +46,17 @@ function mostrarPerfil(perfil) {
     parte.hidden = perfil !== '';
   });
 
-  // Tela do aluno: esconde o restante para ter poucas opções
+   // Tela do aluno: esconde o restante para ter poucas opções
   partesAdultos.forEach(parte => {
-   parte.hidden = perfil === 'aluno' || (perfil === '' && !parte.matches('.about'));
-    mostrarPerfil('');
+    parte.hidden = perfil === 'aluno' || (perfil === '' && !parte.matches('.about'));
+  });
+
   // Pais não veem as ferramentas de montar aulas
   somenteProfessores.forEach(cartao => {
     cartao.hidden = perfil === 'pais';
   });
 }
+  
 
 botoesPerfil.forEach(botao => {
   botao.addEventListener('click', () => {
@@ -69,3 +71,6 @@ document.querySelectorAll('.voltar').forEach(botao => {
     window.scrollTo(0, 0);
   });
 });
+
+
+mostrarPerfil('');
